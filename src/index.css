@@ -1,0 +1,13 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--pink:#f4c2cf;--red:#c8102e;--band:#fbe3ea;--ink:#1D2129;--card:#fff}
+[data-theme=alt]{--pink:#bcd7f2;--red:#1c5fb5;--band:#e1eefb;--ink:#1D2129;--card:#fff}
+[data-theme=secret]{--pink:#15110a;--red:#c9a227;--band:#2a2412;--ink:#f3e3a1;--card:#2a2412}
+html,body,#root{height:100%;margin:0;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+a{cursor:pointer}
+/* GTA V cursors: arrow, middle-finger hand on anything clickable, hourglass while loading */
+*{cursor:url(./assets/cursors/arrow.png) 1 1,default}
+a,button,summary,select,label,[role=button],input[type=submit],input[type=checkbox],input[type=range]{cursor:url(./assets/cursors/hand.png) 13 1,pointer}
+a *,button *,label *,[role=button] *{cursor:inherit}
+input:not([type=submit]):not([type=checkbox]):not([type=range]),textarea{cursor:text}
+button:disabled{cursor:url(./assets/cursors/arrow.png) 1 1,not-allowed}
+body.busy,body.busy *{cursor:url(./assets/cursors/wait.png) 10 16,wait!important}

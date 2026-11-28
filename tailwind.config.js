@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{ts,tsx}'],theme:{extend:{colors:{pink:'var(--pink)',red:'var(--red)',band:'var(--band)',ink:'var(--ink)'},fontFamily:{gta:['Arial','Helvetica','sans-serif']}}}}
